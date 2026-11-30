@@ -12,8 +12,17 @@ class GildedRose {
             if (!items[i].name.equals("Aged Brie")
                     && !items[i].name.equals("Backstage passes to a TAFKAL80ETC concert")) {
                 if (items[i].quality > 0) {
+
                     if (!items[i].name.equals("Sulfuras, Hand of Ragnaros")) {
-                        items[i].quality = items[i].quality - 1;
+
+                        if(items[i].name.equals("Conjured Mana Cake") && (items[i].quality > 1)){
+
+                            items[i].quality = items[i].quality - 2;
+
+                        }else{
+
+                            items[i].quality = items[i].quality - 1;
+                        }
                     }
                 }
             } else {
@@ -45,7 +54,14 @@ class GildedRose {
                     if (!items[i].name.equals("Backstage passes to a TAFKAL80ETC concert")) {
                         if (items[i].quality > 0) {
                             if (!items[i].name.equals("Sulfuras, Hand of Ragnaros")) {
+                                if(items[i].name.equals("Conjured Mana Cake") && (items[i].quality > 1)){
+
+                                items[i].quality = items[i].quality - 2;
+
+                                }else{
+
                                 items[i].quality = items[i].quality - 1;
+                                }
                             }
                         }
                     } else {
